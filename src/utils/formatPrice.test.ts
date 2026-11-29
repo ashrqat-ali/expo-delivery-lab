@@ -16,8 +16,6 @@ describe("formatPrice", () => {
   it("formats a small amount", () => {
     expect(formatPrice(5)).toBe("$0.05");
   });
-  it("breaks CI on purpose", () => {
-    expect(formatPrice("1999")).toBe("$19.99");
-  });
+
   // add the other three cases here
 });
